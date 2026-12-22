@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -21,4 +22,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
