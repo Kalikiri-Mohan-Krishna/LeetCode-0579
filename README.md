@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
 | [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
 ## Manacher
 |  |
@@ -89,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
