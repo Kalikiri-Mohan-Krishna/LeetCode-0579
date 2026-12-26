@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0078-subsets) |
+| [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -62,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0002-add-two-numbers) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0025-reverse-nodes-in-k-group) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
