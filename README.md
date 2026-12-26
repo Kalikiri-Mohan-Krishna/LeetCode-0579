@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0078-subsets) |
+| [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
@@ -69,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
+## Sliding Window
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
