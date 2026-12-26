@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
+| [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
 ## Manacher
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0002-add-two-numbers) |
+| [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
 ## Recursion
 |  |
 | ------- |
@@ -75,4 +77,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
