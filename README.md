@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0002-add-two-numbers) |
 | [1025-divisor-game](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1025-divisor-game) |
+| [3894-traffic-signal-color](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
