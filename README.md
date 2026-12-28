@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Design
 |  |
 | ------- |
