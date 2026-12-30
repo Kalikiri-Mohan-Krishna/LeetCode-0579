@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0145-binary-tree-postorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0225-implement-stack-using-queues) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0145-binary-tree-postorder-traversal) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
