@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
@@ -48,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0078-subsets) |
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
