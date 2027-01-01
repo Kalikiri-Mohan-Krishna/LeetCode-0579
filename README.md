@@ -146,4 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2104-sum-of-subarray-ranges) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
