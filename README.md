@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0904-fruit-into-baskets) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3842-toggle-light-bulbs) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/0032-longest-valid-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Kalikiri-Mohan-Krishna/LeetCode-0579/tree/master/3894-traffic-signal-color) |
